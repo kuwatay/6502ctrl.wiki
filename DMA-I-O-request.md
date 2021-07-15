@@ -20,3 +20,27 @@ The following figure explains how 'WAI' instruction on W65C02 is used to DMA.
 
 > Please make sure *interrupt (IRQ) is disabled*.
 >  Use *'SEI'* instruction beforehand,
+
+## Example to put char in display 
+```asm
+DMA_SIO = 1
+
+DMA_RESET = 1	
+DMA_READ = 2
+DMA_WRITE = 3	
+DMA_STATUS = 4
+
+	;; putc
+putc:	sta dmach
+	bra putc1
+	.word dmarq
+putc1:	wai
+	rts
+
+dmarq:
+	.byte DMA_SIO 		; dmano
+	.byte DMA_WRITE		; write
+	.word $ffff		; dma request block address (unused for SIO)
+dmach:
+	.byte 0			; dma data byte
+```
