@@ -18,5 +18,5 @@ The following figure explains how 'WAI' instruction on W65C02 is used to DMA.
 1. DMA is carried out by supervisor, and the result will be stored in DMARQ area
 1. After the DMA, PC will be the next statement of WAI
 
-> Please make sure interrupt (IRQ) is disabled.
->  use 'SEI' instruction beforehand,
+> Please make sure *interrupt (IRQ) is disabled*.
+>  Use *'SEI'* instruction beforehand,
