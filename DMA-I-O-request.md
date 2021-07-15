@@ -8,4 +8,6 @@ The following figure explains how 'WAI' instruction on W65C02 is used to DMA.
 
 ![DMA](https://github.com/kuwatay/6502ctrl/raw/main/DMA-request.png)
 
+<img src="https://github.com/kuwatay/6502ctrl/raw/main/DMA-request.png" alt="DMA" width="200"/>
+
 ![DMA](https://github.com/kuwatay/6502ctrl/raw/main/DMA-request.png =250x)
