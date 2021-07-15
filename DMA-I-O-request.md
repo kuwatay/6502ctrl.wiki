@@ -7,3 +7,5 @@ All of the I/O should be requested via Direct Memory Access (DMA).
 The following figure explains how 'WAI' instruction on W65C02 is used to DMA.
 
 ![DMA](https://github.com/kuwatay/6502ctrl/raw/main/DMA-request.png)
+
+![DMA](https://github.com/kuwatay/6502ctrl/raw/main/DMA-request.png =250x)
