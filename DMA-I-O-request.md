@@ -1,8 +1,8 @@
 # DMA I/O request
 
 The entire memory of 6502ctrl is ram. 
-64KB memory is available for CPU to use, which include reset vectors($FFFA-$FFFF), zero page($00xx), stack area($01xx).
-On the other hand, no input/output device is mapped in the memory of CPU. 
+This means all 64KB memory is available for CPU to use, that include reset vectors($FFFA-$FFFF), zero page($00xx), stack area($01xx).
+On the other hand, *no input/output device is mapped* in the memory of CPU. 
 Therefore, all of the I/O should be requested via Direct Memory Access (DMA).
 
 The following figure explains how 'WAI' instruction on W65C02 is used to DMA.
