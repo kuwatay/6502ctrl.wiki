@@ -1,5 +1,3 @@
-# DMA I/O request
-
 The entire memory of 6502ctrl is ram. 
 This means all 64KB memory is available for CPU to use, that include reset vectors($FFFA-$FFFF), zero page($00xx), and stack area($01xx).
 On the other hand, *no input/output device is mapped* in the memory of CPU. 
