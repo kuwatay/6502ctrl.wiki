@@ -1,8 +1,9 @@
 # DMA I/O request
 
-No Input/Output device is connected to the W65C02 on 6502ctrl board. 
-
-All of the I/O should be requested via Direct Memory Access (DMA).
+The entire memory of 6502ctrl is ram. 
+64KB memory is available for CPU to use, which include reset vectors($FFFA-$FFFF), zero page($00xx), stack area($01xx).
+On the other hand, no input/output device is mapped in the memory of CPU. 
+Therefore, all of the I/O should be requested via Direct Memory Access (DMA).
 
 The following figure explains how 'WAI' instruction on W65C02 is used to DMA.
 
