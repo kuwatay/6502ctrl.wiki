@@ -7,6 +7,8 @@ The following figure explains how 'WAI' instruction on W65C02 is used to DMA.
 
 <img src="https://github.com/kuwatay/6502ctrl/raw/main/DMA-request.png" alt="DMA" width="500"/>
 
+## DMA CALL Procedure
+
 1. Place DMARQ address just before WAI instruction
 1. DMARQ memory chunk should include the following parameters;
     - DMA Number (byte)
@@ -66,3 +68,7 @@ dmarq:
 dmach:
 	.byte 0			; dma data byte
 ```
+## More example
+
+Please refer examples folder
+https://github.com/kuwatay/6502ctrl/tree/main/examples
