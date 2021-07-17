@@ -2,7 +2,9 @@
 
 ## Schematic
 
+<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-schematic.png">
 <img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-schematic.png" alt="schematic" width="700"/>
+</a>
 
 ## PCB
 
