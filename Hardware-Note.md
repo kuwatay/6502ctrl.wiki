@@ -8,7 +8,9 @@
 
 ## PCB
 
+<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-pcbimage.png">
 <img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-pcbimage.png" alt="PCB" width="700"/>
+</a>
 
 ## BOM
 
