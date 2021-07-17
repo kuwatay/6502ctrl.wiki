@@ -18,12 +18,12 @@
 |P1 	|1	|2x18 Pin Header|
 |P2 -P4,P6,P7	|5	|1x8 Pin Header|
 |P5 	|1	|1x10 Pin Header|
-|R1 R2 R3 R4 	|4	|3.3k|
-|R5 	|1	|10k|
-|R6 	|1	|1k|
+|R1 R2 R3 R4 	|4	|3.3k 1/6W register|
+|R5 	|1	|10k 1/6W register|
+|R6 	|1	|1k 1/6W register|
 |SW1 	|1	|Tactile Switch|
-|U1 	|1	|W65C02|
-|U2 	|1	|HD628128|
-|U3 	|1	|74HC00|
+|U1 	|1	|W65C02 with 40pin socket|
+|U2 	|1	|HD628128 with 32pin socket|
+|U3 	|1	|74HC00 with 14pin socket|
 |U4 	|1	|MicroCardAdapter|
 
