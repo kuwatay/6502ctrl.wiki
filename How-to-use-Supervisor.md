@@ -1,6 +1,8 @@
 ## startup
 
 ```
+% sudo cu -s 115200 -l /dev/cu.usbserial-1410
+
  6502crtl
 
 
