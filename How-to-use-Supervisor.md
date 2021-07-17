@@ -1,3 +1,13 @@
+## startup
+
+```
+ 6502crtl
+
+
+type help to list available commands
+6502ctrl:/>
+```
+
 ## HELP
 
 ```
