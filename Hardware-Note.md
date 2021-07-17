@@ -1,5 +1,7 @@
 # Hardware Note
 
+## Schematic
+
 ## BOM
 
 |Reference	 |Quantity	 |Value|
@@ -17,5 +19,5 @@
 |U1 	|1	|W65C02|
 |U2 	|1	|HD628128|
 |U3 	|1	|74HC00|
+|U4 	|1	|MicroCardAdapter|
 
-U4 	1	MicroCardAdapter
