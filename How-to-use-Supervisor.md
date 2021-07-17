@@ -55,6 +55,19 @@ HELLO.BIN    SPOTLI~1/    GAME65.BIN   ECHO.BIN     FSEVEN~1/    UNIMON.HEX
 WOZMON.HEX   _GAME6~1.BIN LOOP.BIN     WOZMON~1.HEX 
 10 item(s)
 ```
+## loadbin
+```
+6502ctrl:/>loadbin 200 echo.bin
+```
+
+## run echo.bin
+```
+6502ctrl:/>run 200
+input char to echo
+Hello World!
+Keyboard HALT at $0241  (KEYBOARD INTERRUPT by ^C)
+```
+
 
 ## loadhex
 ```
@@ -79,6 +92,6 @@ R65C02/W65C02
 0050 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 : ................
 0060 : FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF : ................
 0070 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 : ................
-] Keyboard HALT at $fd1f
+] Keyboard HALT at $fd1f   (KEYBOARD INTERRUPT by ^C)
 6502ctrl:/>
 ```
