@@ -1,3 +1,5 @@
+## HELP
+
 ```
 6502ctrl:/>help
 available commands:
@@ -33,4 +35,37 @@ step	step processor N cycles (alias s)
 watch	set watch points
 xmrx	receive a file via xmodem
 xmtx	send a file via xmodem
+```
+## dir
+```
+6502ctrl:/>dir
+HELLO.BIN    SPOTLI~1/    GAME65.BIN   ECHO.BIN     FSEVEN~1/    UNIMON.HEX   
+WOZMON.HEX   _GAME6~1.BIN LOOP.BIN     WOZMON~1.HEX 
+10 item(s)
+```
+
+## loadhex
+```
+6502ctrl:/>loadhex unimon.hex
+loading from unimon.hex
+loaded 1884 bytes total from f600-ffff
+```
+
+## run
+
+```
+6502ctrl:/>run f600
+
+Universal Monitor 6502
+R65C02/W65C02
+] D
+0000 : 44 00 FF FF FF FF FF FF FF FF FF FF FF FF FF FF : D...............
+0010 : 00 00 80 00 01 00 00 00 00 53 00 03 00 00 00 FF : .........S......
+0020 : 00 00 00 FF FF FF FF FF 28 00 20 00 00 FF FF FF : ........(. .....
+0030 : 00 00 00 00 00 00 00 00 80 00 00 00 00 00 00 00 : ................
+0040 : FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF : ................
+0050 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 : ................
+0060 : FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF : ................
+0070 : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 : ................
+] 
 ```
