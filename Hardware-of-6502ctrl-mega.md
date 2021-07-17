@@ -3,7 +3,7 @@
 6502ctrl-mega is the simplest implementation. Almost all of the pins of w65c02 is directory connected to Arduino mega ports.
 As Arduino mega has enough pins, no I/O expander is used.
 
-Please refer schematic for pin assignment.
+Please refer the following schematic for pin assignment.
 
 ## Schematic
 
