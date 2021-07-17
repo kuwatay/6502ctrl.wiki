@@ -2,6 +2,8 @@ Welcome to the 6502ctrl wiki!
 
 6502ctrlは[z80ctrl](https://github.com/jblang/z80ctrl)の6502版です。
 
+![](hardware/6502ctrl-mega.jpg)
+
 次の特徴があります。
 * W65C02をフルスピードで動かすことができます。
 
