@@ -1,4 +1,4 @@
-Welcome to the 6502ctrl wiki!
+## Welcome to the 6502ctrl wiki!
 
 6502ctrlは[z80ctrl](https://github.com/jblang/z80ctrl)の6502版です。
 
