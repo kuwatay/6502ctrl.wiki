@@ -11,7 +11,7 @@ type help to list available commands
 ```
 
 ## help
-
+list available commands. **Please note not all of the command is tested enough.**
 ```
 6502ctrl:/>help
 available commands:
