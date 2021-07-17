@@ -74,11 +74,18 @@ More examples are found in the following folder
 https://github.com/kuwatay/6502ctrl/tree/main/examples
 
 ### hello
+print simple message
 https://github.com/kuwatay/6502ctrl/tree/main/examples/hello
+
 ### echo
+echo back program
 https://github.com/kuwatay/6502ctrl/tree/main/examples/echo
+
 ### wozmon
+Apple 1 monitor by steve wozniak
 https://github.com/kuwatay/6502ctrl/tree/main/examples/wozmon
+
 ### Universal Monitor
+Universal monitor by Electrelic, found at https://electrelic.com/electrelic/node/1317
 https://github.com/kuwatay/6502ctrl/tree/main/examples/unimon
 
