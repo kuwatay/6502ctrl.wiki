@@ -49,6 +49,8 @@ xmrx	receive a file via xmodem
 xmtx	send a file via xmodem
 ```
 ## dir
+
+directory listing of SD card
 ```
 6502ctrl:/>dir
 HELLO.BIN    SPOTLI~1/    GAME65.BIN   ECHO.BIN     FSEVEN~1/    UNIMON.HEX   
@@ -56,6 +58,8 @@ WOZMON.HEX   _GAME6~1.BIN LOOP.BIN     WOZMON~1.HEX
 10 item(s)
 ```
 ## loadbin
+
+load binary into memory @ $0200
 ```
 6502ctrl:/>loadbin 200 echo.bin
 ```
@@ -70,6 +74,8 @@ Keyboard HALT at $0241  (KEYBOARD INTERRUPT by ^C)
 
 
 ## loadhex
+
+load unimon.hex file
 ```
 6502ctrl:/>loadhex unimon.hex
 loading from unimon.hex
@@ -77,6 +83,8 @@ loaded 1884 bytes total from f600-ffff
 ```
 
 ## run
+
+run universal monitor
 
 ```
 6502ctrl:/>run f600
