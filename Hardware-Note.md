@@ -2,6 +2,8 @@
 
 ## Schematic
 
+<img src="https://github.com/kuwatay/6502ctrl/hardware/raw/main/6502ctrl-mega-pcbimage.png" alt="DMA" width="500"/>
+
 ## BOM
 
 |Reference	 |Quantity	 |Value|
