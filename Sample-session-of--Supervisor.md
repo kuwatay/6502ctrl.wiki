@@ -1,3 +1,7 @@
+## preparation
+
+Copy binary/ hex image to micro SD card. Insert micro SD card to card-reader of 6502ctrl.
+
 ## startup
 
 ```
