@@ -8,7 +8,7 @@ type help to list available commands
 6502ctrl:/>
 ```
 
-## HELP
+## help
 
 ```
 6502ctrl:/>help
