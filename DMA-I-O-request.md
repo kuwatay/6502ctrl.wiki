@@ -68,7 +68,17 @@ dmarq:
 dmach:
 	.byte 0			; dma data byte
 ```
-## More example
+## More examples
 
-Please refer examples folder
+More examples are found in the following folder
 https://github.com/kuwatay/6502ctrl/tree/main/examples
+
+### hello
+https://github.com/kuwatay/6502ctrl/tree/main/examples/hello
+### echo
+https://github.com/kuwatay/6502ctrl/tree/main/examples/echo
+### wozmon
+https://github.com/kuwatay/6502ctrl/tree/main/examples/wozmon
+### Universal Monitor
+https://github.com/kuwatay/6502ctrl/tree/main/examples/unimon
+
