@@ -13,7 +13,7 @@
 
   この場合には、AVRがソフトウェアでクロックを生成します。上記より遅くなります。
 
-* [Western Design Center(WDC)](https://www.westerndesigncenter.com/)のW65C02のみで動作します。
+* [Western Design Center(WDC)](https://www.westerndesigncenter.com/)の[W65C02](https://www.westerndesigncenter.com/wdc/w65c02s-chip.php)のみで動作します。
 
   WAI命令でI/Oを行う設計のためです。
 
