@@ -93,3 +93,9 @@ Universal monitor by Electrelic, found at https://electrelic.com/electrelic/node
 
 https://github.com/kuwatay/6502ctrl/tree/main/examples/unimon
 
+### OSI (Microsoft) BASIC
+Microsoft Basic for 6502 micro computer, found at http://searle.x10host.com/6502/Simple6502.html
+
+https://github.com/kuwatay/6502ctrl/tree/main/examples/osi_basic
+
+(require ca65 assembler which included in cc65 toolchain https://github.com/cc65/cc65)
