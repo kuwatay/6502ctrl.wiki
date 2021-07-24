@@ -1,6 +1,7 @@
-Simple trace and disasmble
+Trace and disasmble
+
+## enable watch
 ```
-(enable watch)
 6502ctrl:/>watch opfetch
 6502ctrl:/>watch bus
 6502ctrl:/>watch
@@ -10,8 +11,9 @@ watch status:
 	opfetch	0000-ffff
 	bus	0000-ffff
 	dma	disabled
-
-(clear memory 200-300 and load loop.bin)
+```
+## clear memory 200-300 and load loop.bin
+```
 6502ctrl:/>fill 200 300 0
 6502ctrl:/>loadbin 200 loop.bin
 6502ctrl:/>disasm 200
@@ -29,8 +31,9 @@ watch status:
 0020d 00          .    BRK
 0020e 00          .    BRK
 0020f 00          .    BRK
-
-(execute program from 200)
+```
+## trace program from 200
+```
 6502ctrl:/>reset 200
 6502ctrl:/>s 10
 	fffc 00      PH-H rd    /vp      rdy         /rame          <- fetch reset vector
