@@ -12,7 +12,7 @@ watch status:
 	bus	0000-ffff
 	dma	disabled
 ```
-## clear memory 200-300 and load loop.bin
+## clear memory $200-$300 and load 'loop.bin'
 ```
 6502ctrl:/>fill 200 300 0
 6502ctrl:/>loadbin 200 loop.bin
