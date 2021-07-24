@@ -32,7 +32,7 @@ watch status:
 0020e 00          .    BRK
 0020f 00          .    BRK
 ```
-## trace program from 200
+## trace program from $200
 ```
 6502ctrl:/>reset 200
 6502ctrl:/>s 10
