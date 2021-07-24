@@ -12,7 +12,7 @@ watch status:
 	bus	0000-ffff
 	dma	disabled
 ```
-## clear memory $200-$300 and load 'loop.bin'
+## clear memory $200-$300 
 ```
 6502ctrl:/>fill 200 300 0
 6502ctrl:/>dump 200
@@ -40,10 +40,10 @@ ADDR   +0 +1 +2 +3  +4 +5 +6 +7  +8 +9 +A +B  +C +D +E +F   0123456789ABCDEF
 00340  FF FF FF FF  FF FF FF FF  FF FF FF FF  FF FF FF FF   ................
 00350  00 00 00 00  00 00 00 00  00 00 20 00  00 00 00 00   .......... .....
 
+```
+## load 'loop.bin' disasm $200
+```
 6502ctrl:/>loadbin 200 loop.bin
-```
-## disasm $200
-```
 6502ctrl:/>disasm 200
 00200 4c 00 02    L..  JMP $0200
 00203 00          .    BRK
