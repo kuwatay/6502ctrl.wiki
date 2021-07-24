@@ -32,7 +32,7 @@ Please refer the following schematic for pin assignment.
 |R6 	|1	|1k 1/6W register|
 |SW1 	|1	|Tactile Switch|
 |U1 	|1	|W65C02 with 40pin socket|
-|U2 	|1	|HD628128 with 32pin socket|
+|U2 	|1	|128MB RAM such as HD628128 with 32pin socket|
 |U3 	|1	|74HC00 with 14pin socket|
-|U4 	|1	|MicroCardAdapter|
+|U4 	|1	|MicroCardAdapter [ali express link](https://ja.aliexpress.com/item/2038555689.html?spm=a2g0s.9042311.0.0.27424c4dvlJG7j) |
 
