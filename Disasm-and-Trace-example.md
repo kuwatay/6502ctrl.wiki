@@ -16,6 +16,9 @@ watch status:
 ```
 6502ctrl:/>fill 200 300 0
 6502ctrl:/>loadbin 200 loop.bin
+```
+## disasm $200
+```
 6502ctrl:/>disasm 200
 00200 4c 00 02    L..  JMP $0200
 00203 00          .    BRK
