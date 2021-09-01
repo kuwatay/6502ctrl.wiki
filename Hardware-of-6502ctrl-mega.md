@@ -36,7 +36,7 @@ Please refer the following schematic for pin assignment.
 |U3 	|1	|74HC00 with 14pin socket|
 |U4 	|1	|MicroCardAdapter [ali express link](https://ja.aliexpress.com/item/2038555689.html?spm=a2g0s.9042311.0.0.27424c4dvlJG7j) *note 2|
 |D1 	|1	|REV2 BOARD REQUIRE shootkey diode (example is 1SS106) |
-NOTE1: A16 Jumper is not used in current implementation
 
+NOTE1: A16 Jumper is not used in current implementation
 NOTE2: MicroCardAdapter can be installed vertical ,without modification, or horizontal with pin re-arranged. 
 
