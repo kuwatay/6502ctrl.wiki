@@ -38,5 +38,6 @@ Please refer the following schematic for pin assignment.
 |D1 	|1	|REV2 BOARD REQUIRE shootkey diode (example is 1SS106) |
 
 NOTE1: A16 Jumper is not used in current implementation
+
 NOTE2: MicroCardAdapter can be installed vertical ,without modification, or horizontal with pin re-arranged. 
 
