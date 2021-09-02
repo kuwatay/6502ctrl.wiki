@@ -1,4 +1,5 @@
-please modify rev1 board as follows:
+Rev1 board has error around RDY circuit, which might cause bus conflict. 
+Please modify rev1 board as follows:
 
 # new schematic
 
