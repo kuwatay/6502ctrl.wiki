@@ -3,7 +3,7 @@ Please modify rev1 board as follows:
 
 # new schematic
 
-<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev1/r6502ctrl-mega-schematic-mod.jpg">
+<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev1/6502ctrl-mega-schematic-mod.jpg">
 <img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev1/6502ctrl-mega-schematic-mod.jpg" alt="cut trace" width="700"/>
 </a>
 
