@@ -8,7 +8,7 @@ Please refer the following schematic for pin assignment.
 ## Schematic
 
 <a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev2/6502ctrl-mega2-schematic.png">
-<img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev2/6502ctrl-mega-schematic2.png" alt="schematic" width="700"/>
+<img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev2/6502ctrl-mega2-schematic.png" alt="schematic" width="700"/>
 </a>
 
 ## PCB
