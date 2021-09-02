@@ -7,14 +7,14 @@ Please refer the following schematic for pin assignment.
 
 ## Schematic
 
-<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-schematic.png">
-<img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-schematic.png" alt="schematic" width="700"/>
+<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev2/6502ctrl-mega2-schematic.png">
+<img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev2/6502ctrl-mega-schematic2.png" alt="schematic" width="700"/>
 </a>
 
 ## PCB
 
-<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-pcbimage.png">
-<img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/6502ctrl-mega-pcbimage.png" alt="PCB" width="700"/>
+<a href="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev2/6502ctrl-mega2-pcbimage.png">
+<img src="https://github.com/kuwatay/6502ctrl/raw/main/hardware/rev2/6502ctrl-mega2-pcbimage.png" alt="PCB" width="700"/>
 </a>
 
 ## BOM
@@ -35,7 +35,7 @@ Please refer the following schematic for pin assignment.
 |U2 	|1	|128MB RAM such as HD628128 with 32pin socket|
 |U3 	|1	|74HC00 with 14pin socket|
 |U4 	|1	|MicroCardAdapter [ali express link](https://ja.aliexpress.com/item/2038555689.html?spm=a2g0s.9042311.0.0.27424c4dvlJG7j) *note 2|
-|D1 	|1	|REV2 BOARD REQUIRE shootkey diode (example is 1SS106) |
+|D1 	|1	|REV2 BOARD REQUIRE shotkey diode (example is 1SS106) |
 
 NOTE1: A16 Jumper is not used in current implementation
 
